@@ -1,0 +1,63 @@
+====================================================
+RELATÓRIO FINAL — AGÊNCIA DIGITAL (TEMA 02)
+Estratégia de Conteúdo Avançada
+Data: 26/11/2026, 15:21:25
+Missões concluídas: 12 de 12
+====================================================
+
+🏪 NEGÓCIO ESCOLHIDO
+Nome: FOOTZONE
+Tipo: (não informado)
+Descrição: loja especializada na venda de camisas de times, chuteiras, bolas e acessórios de futebol
+
+----------------------------------------------------
+🎯 MISSÕES PRÁTICAS
+----------------------------------------------------
+[✔] 🎭 Persona
+    → Ronaldo 46 anos ex jogador profissional e esta procurando uma camisa de time 
+
+[✔] 🎯 Objetivo SMART
+    → adquirir 20 pessoas que estejam procurando conteúdo de futebol
+
+[✔] 🗺️ Jornada do Consumidor
+    → Ronaldo vê uma publicação da FootZone no Instagram mostrando novas camisas de times e se interessa pela loja.
+
+[✔] 💡 Tópicos de Conteúdo
+    → 1 Lançamentos de camisas de times.  2 Melhores chuteiras para futebol.  3 Dicas para cuidar dos materiais esportivos.  4 Promoções de bolas e acessórios.  5 Curiosidades sobre o futebol.
+
+[✔] ✍️ Conteúdo (publicação)
+    → Você é apaixonado por futebol? Na FootZone você encontra camisas de times, chuteiras, bolas e diversos acessórios para viver sua paixão pelo esporte.
+
+[✔] 📢 Distribuição
+    → Instagram: divulgar produtos, novidades e promoções.  TikTok: publicar vídeos de produtos e conteúdos de futebol.  WhatsApp: atender clientes e realizar vendas.
+
+[✔] 🎯 Personalização
+    → Está precisando de uma chuteira nova? Na FootZone você encontra opções para entrar em campo
+
+[✔] 🔍 SEO
+    → Título SEO: FootZone | Camisas, Chuteiras e Artigos de Futebol.  Palavra-chave: Loja de artigos de futebol.  Meta description: Encontre camisas de times, chuteiras, bolas e acessórios na FootZone. Confira nossos produtos e novidades!
+
+[✔] ❤️ Engajamento
+    → Chamada para ação: Qual é o seu time do coração? Comente aqui e confira os produtos disponíveis na FootZone!
+
+[✔] 🔄 Iteração
+    → Analisar visualizações, curtidas, comentários e vendas. Identificar os produtos mais procurados e melhorar as publicações com poucos resultados.
+
+[✔] 🚀 Tendências
+    → Utilizar vídeos curtos, desafios de futebol, lançamentos de camisas e conteúdos sobre jogadores e campeonatos.
+
+[✔] 🕵️ Concorrência
+    → Concorrente: Centauro.  Análise: Observar os preços, variedade de produtos, promoções e divulgação nas redes sociais.  Diferencial da FootZone: Atendimento personalizado, divulgação de novidades do futebol e foco em produtos para jogadores e torcedores.
+
+----------------------------------------------------
+📄 PÁGINA DE CONTEÚDO (mini-editor)
+----------------------------------------------------
+Título SEO: FOOTZONE
+URL amigável: https://seusite.com.br/FootZone.com.br
+Meta description: Loja especializada na venda de camisas de times, chuteiras, bolas e acessórios de futebol.
+Corpo do conteúdo:
+Você é apaixonado por futebol? Na FootZone você encontra camisas de times, chuteiras, bolas e diversos acessórios para viver sua paixão pelo esporte.
+
+====================================================
+FIM DO RELATÓRIO
+====================================================
